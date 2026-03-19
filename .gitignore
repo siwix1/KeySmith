@@ -1,0 +1,4 @@
+.build/
+KeySmith.app/
+.swiftpm/
+.DS_Store
